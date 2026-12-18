@@ -1,0 +1,1 @@
+<label class="search-input"><span class="sr-only">{{ $label ?? 'Search' }}</span><span aria-hidden="true">⌕</span><input type="search" name="{{ $name ?? 'search' }}" placeholder="{{ $placeholder ?? 'Search anything' }}" {{ $attributes }}></label>
